@@ -64,7 +64,7 @@ namespace printerAPI
             topics = topict + text;
             font_size = Int32.Parse(size.InnerText);
             offsi = Int32.Parse(offsite.InnerText);
-            labelStatus.Text += "Welcome!  " + name.InnerText.ToString();
+            labelStatus.Text += "Welcome Application Client v1.001!  " + name.InnerText.ToString();
             labelStatus.Text += "\n";
 
             Console.WriteLine(topics);
