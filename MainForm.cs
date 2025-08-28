@@ -240,14 +240,16 @@ namespace printerAPI
 
                 PrintInvoiceItem(printer, paperWidth, "No. Transaksi    :", payload.no_order);
                 PrintInvoiceItem(printer, paperWidth, "Tgl. Transaksi   :", payload.tanggal);
-                PrintInvoiceItem(printer, paperWidth, "Layanan          :", payload.servis);
-                PrintInvoiceItem(printer, paperWidth, "Nama Kasir       :", payload.kasir_name);
-                PrintInvoiceItem(printer, paperWidth, "ID Pelanggan     :", payload.customer_id);
-                PrintInvoiceItem(printer, paperWidth, "Nama Pelanggan   :", payload.customer_name);
-                PrintInvoiceItem(printer, paperWidth, "No. Pelanggan    :", payload.customer_phone);
+                // PrintInvoiceItem(printer, paperWidth, "Layanan          :", payload.servis);
+                // PrintInvoiceItem(printer, paperWidth, "Nama Kasir       :", payload.kasir_name);
+                PrintInvoiceItem(printer, paperWidth, "Pelanggan        :", payload.customer_name);
+                PrintInvoiceItem(printer, paperWidth, "No CIF           :", payload.customer_id);
+                PrintInvoiceItem(printer, paperWidth, "No ID            :", "");
                 printer.AlignLeft();
-                printer.Append("Alamat Pelanggan :");
+                printer.Append("Alamat");
                 PrintLeftAlignedText(printer, paperWidth, payload.customer_address);
+                PrintInvoiceItem(printer, paperWidth, "No. Telp         :", payload.customer_phone);
+                PrintInvoiceItem(printer, paperWidth, "Tujuan Transaksi :", "");
                 PrintInvoiceItem(printer, paperWidth, "Catatan          :", payload.notes);
                 printer.NewLines(2);
 
